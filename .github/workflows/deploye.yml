@@ -20,7 +20,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd /home/ubuntu/all_system_of_botivate
+            cd /root/projects/New_Jainx-World-Backend
             git pull
             sudo docker compose -f docker-compose.yml up --build -d
         continue-on-error: true
@@ -33,6 +33,6 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd /home/ubuntu/all_system_of_botivate
+            cd /root/projects/New_Jainx-World-Backend
             git pull
             sudo docker compose -f docker-compose.yml up --build -d
