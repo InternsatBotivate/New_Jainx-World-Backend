@@ -12,7 +12,7 @@ app.use(express.json());
 
 app.use("/api/hp", hpRoutes);
 
-app.get("/health",(req, res)=>{
+app.get("/",(req, res)=>{
   return res.send("done ")
 })
 
